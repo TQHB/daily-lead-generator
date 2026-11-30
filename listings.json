@@ -67605,5 +67605,104 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291546,
+    "address": "4613 Ireland St B, Houston, TX 77016",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77016",
+    "price": 279990,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1627,
+    "year_built": 2022,
+    "price_per_sqft": 172,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "16480304",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/4613-ireland-st-b-houston-tx-77016/16480304",
+    "zillow_url": null,
+    "agent": {
+      "name": "Jose Nieto",
+      "brokerage": "Nan & Company Properties - Corporate Office (Heights)",
+      "phone": "281-258-5019"
+    },
+    "sms_message": "Hi Jose, this is Vivek, local Investor. Interested in your listing at 4613 Ireland St B, Houston, TX 77016, Houston TX 77016. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291547,
+    "address": "6618 River Bluff Dr, Houston, TX 77085",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77085",
+    "price": 205000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1942,
+    "year_built": 1985,
+    "price_per_sqft": 106,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "3548020",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/6618-river-bluff-dr-houston-tx-77085/3548020",
+    "zillow_url": null,
+    "agent": {
+      "name": "Gabriela Guillen",
+      "brokerage": "Keller Williams Realty Metropolitan",
+      "phone": "8324629556"
+    },
+    "sms_message": "Hi Gabriela, this is Vivek, local Investor. Interested in your listing at 6618 River Bluff Dr, Houston, TX 77085, Houston TX 77085. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291548,
+    "address": "21914 Paril Creek Dr, Houston, TX 77073",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77073",
+    "price": 225000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1794,
+    "year_built": 2006,
+    "price_per_sqft": 125,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "3712221",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/21914-paril-creek-dr-houston-tx-77073/3712221",
+    "zillow_url": null,
+    "agent": {
+      "name": "Emmanuel Guerrero",
+      "brokerage": "PROXY REALTY, INC.",
+      "phone": "7135174410"
+    },
+    "sms_message": "Hi Emmanuel, this is Vivek, local Investor. Interested in your listing at 21914 Paril Creek Dr, Houston, TX 77073, Houston TX 77073. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
