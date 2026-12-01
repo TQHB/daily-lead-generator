@@ -67704,5 +67704,203 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291549,
+    "address": "18284 Bellfounder Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77306",
+    "price": 187500,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1800,
+    "year_built": 2018,
+    "price_per_sqft": 104,
+    "dom": 0,
+    "status": "Active",
+    "mls": "17717869",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/18284-bellfounder-dr-conroe-tx-77306/17717869",
+    "zillow_url": null,
+    "agent": {
+      "name": "Melvin Villalta",
+      "brokerage": "eXp Realty LLC",
+      "phone": "9362351129"
+    },
+    "sms_message": "Hi Melvin, this is Vivek, local Investor. Interested in your listing at 18284 Bellfounder Dr, Conroe TX 77306. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291550,
+    "address": "16118 Stoltje Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77306",
+    "price": 131000,
+    "beds": 2,
+    "baths": 1,
+    "sqft": 972,
+    "year_built": 1982,
+    "price_per_sqft": 135,
+    "dom": 0,
+    "status": "Active",
+    "mls": "5272136",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/16118-stoltje-dr-conroe-tx-77306/5272136",
+    "zillow_url": null,
+    "agent": {
+      "name": "Martha Castillo",
+      "brokerage": "Texas Signature Realty",
+      "phone": "832-852-4408"
+    },
+    "sms_message": "Hi Martha, this is Vivek, local Investor. Interested in your listing at 16118 Stoltje Dr, Conroe TX 77306. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291551,
+    "address": "12 County Road 3541",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 200000,
+    "beds": 6,
+    "baths": 3,
+    "sqft": 2496,
+    "year_built": 2022,
+    "price_per_sqft": 80,
+    "dom": 0,
+    "status": "Active",
+    "mls": "12537917",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/12-county-road-3541-cleveland-tx-77327/12537917",
+    "zillow_url": null,
+    "agent": {
+      "name": "Jose Joya",
+      "brokerage": "RE/MAX Universal",
+      "phone": "2818651845"
+    },
+    "sms_message": "Hi Jose, this is Vivek, local Investor. Interested in your listing at 12 County Road 3541, Cleveland TX 77327. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291552,
+    "address": "10426 Royal Oaks Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77016",
+    "price": 299700,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1646,
+    "year_built": 2026,
+    "price_per_sqft": 182,
+    "dom": 0,
+    "status": "New Construction",
+    "mls": "3248758",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/10426-royal-oaks-dr-houston-tx-77016/3248758",
+    "zillow_url": null,
+    "agent": {
+      "name": "Jeff Wallace",
+      "brokerage": "Wallace Realty",
+      "phone": "713-296-9556"
+    },
+    "sms_message": "Hi Jeff, this is Vivek, local Investor. Interested in your listing at 10426 Royal Oaks Dr, Houston TX 77016. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291553,
+    "address": "5326 Avenue J",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77011",
+    "price": 255000,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1530,
+    "year_built": 2009,
+    "price_per_sqft": 167,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "8789015",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/5326-avenue-j-houston-tx-77011/8789015",
+    "zillow_url": null,
+    "agent": {
+      "name": "Candy Joya",
+      "brokerage": "Surge Realty",
+      "phone": "832-878-5692"
+    },
+    "sms_message": "Hi Candy, this is Vivek, local Investor. Interested in your listing at 5326 Avenue J, Houston TX 77011. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291554,
+    "address": "17506 Baronshire Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77070",
+    "price": 239786,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1449,
+    "year_built": 1977,
+    "price_per_sqft": 165,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "10031688",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/17506-baronshire-dr-houston-tx-77070/10031688",
+    "zillow_url": null,
+    "agent": {
+      "name": "Aqeel Virk",
+      "brokerage": "Keller Williams Realty Southwest",
+      "phone": "281-984-4321"
+    },
+    "sms_message": "Hi Aqeel, this is Vivek, local Investor. Interested in your listing at 17506 Baronshire Dr, Houston TX 77070. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
