@@ -68298,5 +68298,203 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291567,
+    "address": "6015 Fergis Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 250000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1970,
+    "year_built": 2012,
+    "price_per_sqft": 127,
+    "dom": 0,
+    "status": "Active",
+    "mls": "3760679",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/6015-fergis-dr-katy-tx-77449/3760679",
+    "zillow_url": null,
+    "agent": {
+      "name": "Linda Bocanegra",
+      "brokerage": "Luxurious Living",
+      "phone": "3053976242"
+    },
+    "sms_message": "Hi Linda, this is Vivek, local Investor. Interested in your listing at 6015 Fergis Dr, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291568,
+    "address": "19503 Billineys Park Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 237000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1216,
+    "year_built": 2004,
+    "price_per_sqft": 195,
+    "dom": 0,
+    "status": "Active",
+    "mls": "3706981",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/19503-billineys-park-dr-katy-tx-77449/3706981",
+    "zillow_url": null,
+    "agent": {
+      "name": "Isaac Alva",
+      "brokerage": "HomeSmart",
+      "phone": "281-777-9283"
+    },
+    "sms_message": "Hi Isaac, this is Vivek, local Investor. Interested in your listing at 19503 Billineys Park Dr, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291569,
+    "address": "20118 Seablossom Ln",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 189500,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1102,
+    "year_built": 1981,
+    "price_per_sqft": 172,
+    "dom": 0,
+    "status": "Active",
+    "mls": "3505064",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/20118-seablossom-ln-katy-tx-77449/3505064",
+    "zillow_url": null,
+    "agent": {
+      "name": "Mark Narro",
+      "brokerage": "RE/MAX Signature",
+      "phone": "2817982676"
+    },
+    "sms_message": "Hi Mark, this is Vivek, local Investor. Interested in your listing at 20118 Seablossom Ln, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291570,
+    "address": "12511 Still Harbour Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77041",
+    "price": 845000,
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3918,
+    "year_built": 2001,
+    "price_per_sqft": 216,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3606326",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/12511-still-harbour-dr-houston-tx-77041/3606326",
+    "zillow_url": null,
+    "agent": {
+      "name": "Jasmeeta Singh",
+      "brokerage": "REALM Real Estate Professionals - Galleria",
+      "phone": "7138588229"
+    },
+    "sms_message": "Hi Jasmeeta, this is Vivek, local Investor. Interested in your listing at 12511 Still Harbour Dr, Houston TX 77041. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291571,
+    "address": "5922 Central Falls Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77041",
+    "price": 315000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1839,
+    "year_built": 1985,
+    "price_per_sqft": 171,
+    "dom": 0,
+    "status": "Active",
+    "mls": "8644830",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/5922-central-falls-dr-houston-tx-77041/8644830",
+    "zillow_url": null,
+    "agent": {
+      "name": "Leeanne Dyment",
+      "brokerage": "Keller Williams Preferred",
+      "phone": "9783754763"
+    },
+    "sms_message": "Hi Leeanne, this is Vivek, local Investor. Interested in your listing at 5922 Central Falls Dr, Houston TX 77041. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291572,
+    "address": "6207 Briar Rose Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77057",
+    "price": 1699000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3005,
+    "year_built": 1955,
+    "price_per_sqft": 565,
+    "dom": 0,
+    "status": "Active",
+    "mls": "10998367",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/6207-briar-rose-dr-houston-tx-77057/10998367",
+    "zillow_url": null,
+    "agent": {
+      "name": "Taylor Jackson",
+      "brokerage": "Martha Turner Sotheby's International Realty",
+      "phone": "7138259978"
+    },
+    "sms_message": "Hi Taylor, this is Vivek, local Investor. Interested in your listing at 6207 Briar Rose Dr, Houston TX 77057. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
