@@ -69321,5 +69321,203 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291598,
+    "address": "394 County Road 5102h",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 145000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1152,
+    "year_built": 2020,
+    "price_per_sqft": 126,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "15268249",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/394-county-road-5102h-cleveland-tx-77327/15268249",
+    "zillow_url": null,
+    "agent": {
+      "name": "Dayana Flores",
+      "brokerage": "Realty Of America, LLC",
+      "phone": "8323677730"
+    },
+    "sms_message": "Hi Dayana, this is Vivek, local Investor. Interested in your listing at 394 County Road 5102h, Cleveland TX 77327. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291599,
+    "address": "23032 Mossy Glen Rd",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77328",
+    "price": 189990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1418,
+    "year_built": 2027,
+    "price_per_sqft": 134,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "17755275",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/23032-mossy-glen-rd-cleveland-tx-77328/17755275",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Marti",
+      "brokerage": "Keller Williams City View",
+      "phone": "888-845-3451"
+    },
+    "sms_message": "Hi Christopher, this is Vivek, local Investor. Interested in your listing at 23032 Mossy Glen Rd, Cleveland TX 77328. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291600,
+    "address": "805 Willow Ave",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 195000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1432,
+    "year_built": 2019,
+    "price_per_sqft": 136,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "14967777",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/805-willow-ave-cleveland-tx-77327/14967777",
+    "zillow_url": null,
+    "agent": {
+      "name": "Lance Loken",
+      "brokerage": "Keller Williams Platinum",
+      "phone": "832-564-4527"
+    },
+    "sms_message": "Hi Lance, this is Vivek, local Investor. Interested in your listing at 805 Willow Ave, Cleveland TX 77327. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291601,
+    "address": "1823 Tucumcari Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77090",
+    "price": 340000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2595,
+    "year_built": 1976,
+    "price_per_sqft": 131,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3351893",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/1823-tucumcari-dr-houston-tx-77090/3351893",
+    "zillow_url": null,
+    "agent": {
+      "name": "Stephanie Scharf",
+      "brokerage": "CB&A, Realtors\u00ae",
+      "phone": "9097723306"
+    },
+    "sms_message": "Hi Stephanie, this is Vivek, local Investor. Interested in your listing at 1823 Tucumcari Dr, Houston TX 77090. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291602,
+    "address": "1307 Marshall St",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77006",
+    "price": 1100000,
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2866,
+    "year_built": 1917,
+    "price_per_sqft": 384,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "2986038",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/1307-marshall-st-houston-tx-77006/2986038",
+    "zillow_url": null,
+    "agent": {
+      "name": "Katie Forney",
+      "brokerage": "Compass RE Texas, LLC - Houston",
+      "phone": "713-775-6933"
+    },
+    "sms_message": "Hi Katie, this is Vivek, local Investor. Interested in your listing at 1307 Marshall St, Houston TX 77006. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291603,
+    "address": "1742 Viking Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77018",
+    "price": 2026000,
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 5049,
+    "year_built": 2026,
+    "price_per_sqft": 401,
+    "dom": 0,
+    "status": "New Construction",
+    "mls": "3164973",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/1742-viking-dr-houston-tx-77018/3164973",
+    "zillow_url": null,
+    "agent": {
+      "name": "Victoria Hawes",
+      "brokerage": "16th Street Realty LLC",
+      "phone": "832-296-1663"
+    },
+    "sms_message": "Hi Victoria, this is Vivek, local Investor. Interested in your listing at 1742 Viking Dr, Houston TX 77018. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
