@@ -72786,5 +72786,203 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291703,
+    "address": "2890 Lake Vista Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77306",
+    "price": 198500,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2300,
+    "year_built": 1995,
+    "price_per_sqft": 86,
+    "dom": 0,
+    "status": "Active",
+    "mls": "00000000",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/2890-lake-vista-dr-conroe-tx-77306/00000000",
+    "zillow_url": null,
+    "agent": {
+      "name": null,
+      "brokerage": null,
+      "phone": null
+    },
+    "sms_message": "Hi there, this is Vivek, local Investor. Interested in your listing at 2890 Lake Vista Dr, Conroe TX 77306. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291704,
+    "address": "21516 Pinewood Terrace Ct",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 233000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1550,
+    "year_built": 1998,
+    "price_per_sqft": 150,
+    "dom": 0,
+    "status": "Active",
+    "mls": "3555863",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/21516-pinewood-terrace-ct-katy-tx-77449/3555863",
+    "zillow_url": null,
+    "agent": {
+      "name": "Brittany Lawrence",
+      "brokerage": "Better Homes and Gardens Real Estate Gary Greene - Cypress",
+      "phone": null
+    },
+    "sms_message": "Hi Brittany, this is Vivek, local Investor. Interested in your listing at 21516 Pinewood Terrace Ct, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291705,
+    "address": "3555 Paganini Pl",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77493",
+    "price": 219900,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1570,
+    "year_built": 2018,
+    "price_per_sqft": 140,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "14434731",
+    "source": "HAR",
+    "scenario_id": 8,
+    "har_url": "https://www.har.com/homedetail/3555-paganini-pl-katy-tx-77493/14434731",
+    "zillow_url": null,
+    "agent": {
+      "name": "Amin Dawood",
+      "brokerage": "Keller Williams Signature",
+      "phone": "7139224074"
+    },
+    "sms_message": "Hi Amin, this is Vivek, local Investor. Interested in your listing at 3555 Paganini Pl, Katy TX 77493. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291706,
+    "address": "353 Champions Colony III",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77069",
+    "price": 337500,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2428,
+    "year_built": 1979,
+    "price_per_sqft": 139,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3503822",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/353-champions-colony-iii-houston-tx-77069/3503822",
+    "zillow_url": null,
+    "agent": {
+      "name": "Luis Enrique Bello Parra",
+      "brokerage": "Cattell Real Estate Group, INC",
+      "phone": "9199043095"
+    },
+    "sms_message": "Hi Luis, this is Vivek, local Investor. Interested in your listing at 353 Champions Colony III, Houston TX 77069. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291707,
+    "address": "15922 Kenbrook Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77489",
+    "price": 235000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1179,
+    "year_built": 1976,
+    "price_per_sqft": 199,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "2401921",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/15922-kenbrook-dr-missouri-city-tx-77489/2401921",
+    "zillow_url": null,
+    "agent": {
+      "name": "Brittney Golden",
+      "brokerage": "Braden Real Estate Group",
+      "phone": "4092397396"
+    },
+    "sms_message": "Hi Brittney, this is Vivek, local Investor. Interested in your listing at 15922 Kenbrook Dr, Houston TX 77489. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291708,
+    "address": "11518 Foxburo Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77065",
+    "price": 525000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2617,
+    "year_built": 1995,
+    "price_per_sqft": 201,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3236727",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/11518-foxburo-dr-houston-tx-77065/3236727",
+    "zillow_url": null,
+    "agent": {
+      "name": "Heather Garcia",
+      "brokerage": "CB&A, Realtors\u00ae-Katy",
+      "phone": "7134160572"
+    },
+    "sms_message": "Hi Heather, this is Vivek, local Investor. Interested in your listing at 11518 Foxburo Dr, Houston TX 77065. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
