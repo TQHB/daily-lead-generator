@@ -72984,5 +72984,236 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291709,
+    "address": "1320 N 7th Street",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77301",
+    "price": 160000,
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1340,
+    "year_built": 1978,
+    "price_per_sqft": 119,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "5310334",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/1320-n-7th-st-conroe-tx-77301/5310334",
+    "zillow_url": null,
+    "agent": {
+      "name": "Roxana Filiuta",
+      "brokerage": "RE/MAX Elite Properties",
+      "phone": "3466895119"
+    },
+    "sms_message": "Hi Roxana, this is Vivek, local Investor. Interested in your listing at 1320 N 7th Street, Conroe TX 77301. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291710,
+    "address": "329 Shoreview Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77303",
+    "price": 142000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1721,
+    "year_built": 2024,
+    "price_per_sqft": 83,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "16229683",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/329-shoreview-dr-conroe-tx-77303/16229683",
+    "zillow_url": null,
+    "agent": {
+      "name": "Ory Hensley",
+      "brokerage": "Lanee Scott Realtors\u00ae",
+      "phone": "5125854973"
+    },
+    "sms_message": "Hi Ory, this is Vivek, local Investor. Interested in your listing at 329 Shoreview Dr, Conroe TX 77303. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291711,
+    "address": "12920 Bengal Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77306",
+    "price": 189990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1402,
+    "year_built": 2027,
+    "price_per_sqft": 136,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "17764426",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/12920-bengal-dr-conroe-tx-77306/17764426",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Marti",
+      "brokerage": "Keller Williams City View",
+      "phone": "8888453451"
+    },
+    "sms_message": "Hi Christopher, this is Vivek, local Investor. Interested in your listing at 12920 Bengal Dr, Conroe TX 77306. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291712,
+    "address": "398 Road 590106",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 141990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1049,
+    "year_built": 2027,
+    "price_per_sqft": 135,
+    "dom": 0,
+    "status": "Active",
+    "mls": "17106525",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/398-road-590106-cleveland-tx-77327/17106525",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Marti",
+      "brokerage": "Keller Williams City View",
+      "phone": "8888453451"
+    },
+    "sms_message": "Hi Christopher, this is Vivek, local Investor. Interested in your listing at 398 Road 590106, Cleveland TX 77327. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291713,
+    "address": "11306 Briar Rose Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77077",
+    "price": 280000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2403,
+    "year_built": 1977,
+    "price_per_sqft": 117,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3436006",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/11306-briar-rose-dr-houston-tx-77077/3436006",
+    "zillow_url": null,
+    "agent": {
+      "name": "Brian Chiu",
+      "brokerage": "Compass RE Texas, LLC - Houston",
+      "phone": "2818446709"
+    },
+    "sms_message": "Hi Brian, this is Vivek, local Investor. Interested in your listing at 11306 Briar Rose Dr, Houston TX 77077. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291714,
+    "address": "3526 Cline St",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77020",
+    "price": 285000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1952,
+    "year_built": 2005,
+    "price_per_sqft": 146,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3717051",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/3526-cline-st-houston-tx-77020/3717051",
+    "zillow_url": null,
+    "agent": {
+      "name": "Connery Cole",
+      "brokerage": "Keller Williams Realty Metropolitan",
+      "phone": "5613136208"
+    },
+    "sms_message": "Hi Connery, this is Vivek, local Investor. Interested in your listing at 3526 Cline St, Houston TX 77020. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291715,
+    "address": "4834 Macridge Blvd",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77053",
+    "price": 250000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1519,
+    "year_built": 1966,
+    "price_per_sqft": 165,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "7967149",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/4834-macridge-blvd-houston-tx-77053/7967149",
+    "zillow_url": null,
+    "agent": {
+      "name": "Ana Aponte",
+      "brokerage": "eXp Realty LLC",
+      "phone": "8328704134"
+    },
+    "sms_message": "Hi Ana, this is Vivek, local Investor. Interested in your listing at 4834 Macridge Blvd, Houston TX 77053. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
