@@ -73545,5 +73545,137 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291726,
+    "address": "19542 Tahoka Springs Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 250000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2380,
+    "year_built": 2003,
+    "price_per_sqft": 105,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "3674172",
+    "source": "HAR",
+    "scenario_id": 9,
+    "har_url": "https://www.har.com/homedetail/19542-tahoka-springs-dr-katy-tx-77449/3674172",
+    "zillow_url": null,
+    "agent": {
+      "name": "Dina Fuentes",
+      "brokerage": "Orchard Brokerage",
+      "phone": "8329636953"
+    },
+    "sms_message": "Hi Dina, this is Vivek, local Investor. Interested in your listing at 19542 Tahoka Springs Dr, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291727,
+    "address": "7711 High Star Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77036",
+    "price": 349999,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2546,
+    "year_built": 1965,
+    "price_per_sqft": 137,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3284345",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/7711-high-star-dr-houston-tx-77036/3284345",
+    "zillow_url": null,
+    "agent": {
+      "name": "Cristal Fagan",
+      "brokerage": "LPT Realty, LLC",
+      "phone": "2814074237"
+    },
+    "sms_message": "Hi Cristal, this is Vivek, local Investor. Interested in your listing at 7711 High Star Dr, Houston TX 77036. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291728,
+    "address": "17218 Hollow Sands Ct",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77084",
+    "price": 295000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2176,
+    "year_built": 2004,
+    "price_per_sqft": 136,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3710714",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/17218-hollow-sands-ct-houston-tx-77084/3710714",
+    "zillow_url": null,
+    "agent": {
+      "name": "Isis McCraw",
+      "brokerage": "Texas Integrity & Associates LLC",
+      "phone": "7136289379"
+    },
+    "sms_message": "Hi Isis, this is Vivek, local Investor. Interested in your listing at 17218 Hollow Sands Ct, Houston TX 77084. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291729,
+    "address": "14427 Campden Hill Rd",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77045",
+    "price": 175000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1292,
+    "year_built": 1960,
+    "price_per_sqft": 135,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "3245498",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/14427-campden-hill-rd-houston-tx-77045/3245498",
+    "zillow_url": null,
+    "agent": {
+      "name": "Brook Wilson",
+      "brokerage": "BMW Realty of Texas, LLC",
+      "phone": "3467148666"
+    },
+    "sms_message": "Hi Brook, this is Vivek, local Investor. Interested in your listing at 14427 Campden Hill Rd, Houston TX 77045. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
