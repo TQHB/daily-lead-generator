@@ -73677,5 +73677,104 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291730,
+    "address": "4910 Windy Brook Ln",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 245000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2022,
+    "year_built": 2001,
+    "price_per_sqft": 121,
+    "dom": 0,
+    "status": "Active",
+    "mls": "7934040",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/4910-windy-brook-ln-katy-tx-77449/7934040?lid=11494488",
+    "zillow_url": null,
+    "agent": {
+      "name": "Angela Moore",
+      "brokerage": "HomeSmart",
+      "phone": "8323779466"
+    },
+    "sms_message": "Hi Angela, this is Vivek, local Investor. Interested in your listing at 4910 Windy Brook Ln, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291731,
+    "address": "4282 Taylorcrest Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77493",
+    "price": 215000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1850,
+    "year_built": 2004,
+    "price_per_sqft": 116,
+    "dom": 0,
+    "status": "Active",
+    "mls": "17185912",
+    "source": "HAR",
+    "scenario_id": 8,
+    "har_url": "https://www.har.com/homedetail/4282-taylorcrest-dr-katy-tx-77493/17185912",
+    "zillow_url": null,
+    "agent": {
+      "name": "Dina Verteramo",
+      "brokerage": "Highland Homes Realty",
+      "phone": "8885243182"
+    },
+    "sms_message": "Hi Dina, this is Vivek, local Investor. Interested in your listing at 4282 Taylorcrest Dr, Katy TX 77493. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291732,
+    "address": "18834 Sandelford Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 250000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1610,
+    "year_built": 2004,
+    "price_per_sqft": 155,
+    "dom": 0,
+    "status": "Active",
+    "mls": "8631601",
+    "source": "HAR",
+    "scenario_id": 9,
+    "har_url": "https://www.har.com/homedetail/18834-sandelford-dr-katy-tx-77449/8631601",
+    "zillow_url": null,
+    "agent": {
+      "name": "Bea Flores",
+      "brokerage": "Sovereign Real Estate Grp",
+      "phone": "8326232121"
+    },
+    "sms_message": "Hi Bea, this is Vivek, local Investor. Interested in your listing at 18834 Sandelford Dr, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
