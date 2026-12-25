@@ -74700,5 +74700,203 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291761,
+    "address": "5915 Road 590110",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 176990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1500,
+    "year_built": 2027,
+    "price_per_sqft": 118,
+    "dom": 0,
+    "status": "Under Contract - P",
+    "mls": "17594707",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "https://www.har.com/homedetail/5915-road-590110-cleveland-tx-77327/17594707",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Marti",
+      "brokerage": "Keller Williams City View",
+      "phone": "8888453451"
+    },
+    "sms_message": "Hey Christopher, this is Vivek, local investor. Interested in one of your listings at 5915 Road 590110, Cleveland TX 77327. I see it's under contract \u2014 please let me know if the current buyer doesn't perform. Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291762,
+    "address": "25602 Rainbow Lake Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77493",
+    "price": 240000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1713,
+    "year_built": 1998,
+    "price_per_sqft": 140,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "19450",
+    "source": "HAR",
+    "scenario_id": 8,
+    "har_url": "https://www.har.com/homedetail/25602-rainbow-lake-dr-katy-tx-77493/19450",
+    "zillow_url": null,
+    "agent": {
+      "name": null,
+      "brokerage": null,
+      "phone": null
+    },
+    "sms_message": "Hi there, this is Vivek, local Investor. Interested in your listing at 25602 Rainbow Lake Dr, Katy TX 77493. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291763,
+    "address": "9451 Quail Ridge Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77493",
+    "price": 250000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2876,
+    "year_built": 2000,
+    "price_per_sqft": 87,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "19451",
+    "source": "HAR",
+    "scenario_id": 8,
+    "har_url": "https://www.har.com/homedetail/9451-quail-ridge-dr-katy-tx-77493/19451",
+    "zillow_url": null,
+    "agent": {
+      "name": "Vicky Huffstuttler",
+      "brokerage": "EXP Realty, LLC",
+      "phone": null
+    },
+    "sms_message": "Hi Vicky, this is Vivek, local Investor. Interested in your listing at 9451 Quail Ridge Dr, Katy TX 77493. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291764,
+    "address": "6302 Autumn Arbor Dr, Houston, TX 77092",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77092",
+    "price": 370000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1966,
+    "year_built": 1971,
+    "price_per_sqft": 188,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3316625",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/6302-autumn-arbor-dr-houston-tx-77092/3316625",
+    "zillow_url": null,
+    "agent": {
+      "name": "Melissa Burgos",
+      "brokerage": "JLA Realty",
+      "phone": "2816357850"
+    },
+    "sms_message": "Hi Melissa, this is Vivek, local Investor. Interested in your listing at 6302 Autumn Arbor Dr, Houston, TX 77092, Houston TX 77092. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291765,
+    "address": "8129 W Montgomery Rd, Houston, TX 77088",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77088",
+    "price": 300000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 0,
+    "year_built": 0,
+    "price_per_sqft": null,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "2964777",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/8129-w-montgomery-rd-houston-tx-77088/2964777",
+    "zillow_url": null,
+    "agent": {
+      "name": "LaToya Jones",
+      "brokerage": "Nydan Group LLC",
+      "phone": "8328574979"
+    },
+    "sms_message": "Hi LaToya, this is Vivek, local Investor. Interested in your listing at 8129 W Montgomery Rd, Houston, TX 77088, Houston TX 77088. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291766,
+    "address": "8903 Spring Knoll Forest Dr, Houston, TX 77080",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77080",
+    "price": 339000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2053,
+    "year_built": 2017,
+    "price_per_sqft": 165,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "13749090",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/8903-spring-knoll-forest-dr-houston-tx-77080/13749090",
+    "zillow_url": null,
+    "agent": {
+      "name": "Julia Fitch",
+      "brokerage": "Compass RE Texas, LLC - Austin",
+      "phone": "8322068845"
+    },
+    "sms_message": "Hi Julia, this is Vivek, local Investor. Interested in your listing at 8903 Spring Knoll Forest Dr, Houston, TX 77080, Houston TX 77080. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
