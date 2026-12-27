@@ -74898,5 +74898,71 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291767,
+    "address": "22422 Tucker Orchard Ln",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 225000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1560,
+    "year_built": 2015,
+    "price_per_sqft": 144,
+    "dom": 0,
+    "status": "Active",
+    "mls": "2364177",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/22422-tucker-orchard-ln-katy-tx-77449/2364177",
+    "zillow_url": null,
+    "agent": {
+      "name": "Amanda Desormeaux",
+      "brokerage": "Real Property Management Alamo",
+      "phone": null
+    },
+    "sms_message": "Hi Amanda, this is Vivek, local Investor. Interested in your listing at 22422 Tucker Orchard Ln, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291768,
+    "address": "20650 Creekbend Dr",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 250000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1556,
+    "year_built": 2020,
+    "price_per_sqft": 161,
+    "dom": 0,
+    "status": "Active",
+    "mls": "26782875",
+    "source": "HAR",
+    "scenario_id": 8,
+    "har_url": "https://www.har.com/homedetail/20650-creekbend-dr-katy-tx-77449/26782875",
+    "zillow_url": null,
+    "agent": {
+      "name": null,
+      "brokerage": null,
+      "phone": null
+    },
+    "sms_message": "Hi there, this is Vivek, local Investor. Interested in your listing at 20650 Creekbend Dr, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
