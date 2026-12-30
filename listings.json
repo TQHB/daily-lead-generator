@@ -75690,5 +75690,170 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291791,
+    "address": "103 Cypress Ln",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77301",
+    "price": 169000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1235,
+    "year_built": 1978,
+    "price_per_sqft": 137,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "5240751",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/103-cypress-ln-conroe-tx-77301/5240751",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Townsend",
+      "brokerage": "Pinnacle Realty Advisors",
+      "phone": "2818141037"
+    },
+    "sms_message": "Hi Christopher, this is Vivek, local Investor. Interested in your listing at 103 Cypress Ln, Conroe TX 77301. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291792,
+    "address": "17311 N Baron Village Dr",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77306",
+    "price": 164990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1029,
+    "year_built": 2027,
+    "price_per_sqft": 160,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "17766902",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/17311-n-baron-village-dr-conroe-tx-77306/17766902",
+    "zillow_url": null,
+    "agent": {
+      "name": "Jonathan Woodruff",
+      "brokerage": "D.R. Horton-Texas, LTD",
+      "phone": "2818191747"
+    },
+    "sms_message": "Hi Jonathan, this is Vivek, local Investor. Interested in your listing at 17311 N Baron Village Dr, Conroe TX 77306. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291793,
+    "address": "15413 Glinton Farm Ln",
+    "city": "Conroe",
+    "state": "TX",
+    "zip": "77303",
+    "price": 175990,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1411,
+    "year_built": 2027,
+    "price_per_sqft": 125,
+    "dom": 0,
+    "status": "For Sale",
+    "mls": "17766974",
+    "source": "HAR",
+    "scenario_id": 2,
+    "har_url": "https://www.har.com/homedetail/15413-glinton-farm-ln-conroe-tx-77303/17766974",
+    "zillow_url": null,
+    "agent": {
+      "name": "Christopher Marti",
+      "brokerage": "Keller Williams City View",
+      "phone": "8888453451"
+    },
+    "sms_message": "Hi Christopher, this is Vivek, local Investor. Interested in your listing at 15413 Glinton Farm Ln, Conroe TX 77303. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291794,
+    "address": "946 Road 5918",
+    "city": "Cleveland",
+    "state": "TX",
+    "zip": "77327",
+    "price": 189000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 0,
+    "year_built": 0,
+    "price_per_sqft": null,
+    "dom": 0,
+    "status": "Active",
+    "mls": "5900000",
+    "source": "HAR",
+    "scenario_id": 6,
+    "har_url": "",
+    "zillow_url": null,
+    "agent": {
+      "name": null,
+      "brokerage": null,
+      "phone": null
+    },
+    "sms_message": "Hi there, this is Vivek, local Investor. Interested in your listing at 946 Road 5918, Cleveland TX 77327. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291795,
+    "address": "22030 Rachael Ln",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 225000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1579,
+    "year_built": 2006,
+    "price_per_sqft": 142,
+    "dom": 0,
+    "status": "Active",
+    "mls": "13512858",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/22030-rachael-ln-katy-tx-77449/13512858",
+    "zillow_url": null,
+    "agent": {
+      "name": null,
+      "brokerage": null,
+      "phone": null
+    },
+    "sms_message": "Hi there, this is Vivek, local Investor. Interested in your listing at 22030 Rachael Ln, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
