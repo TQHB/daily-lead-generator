@@ -76119,5 +76119,137 @@
       "red_flags": [],
       "opportunity_notes": []
     }
+  },
+  {
+    "id": 16291804,
+    "address": "17611 Arcadia Dr, Katy, TX 77449",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77449",
+    "price": 240000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1968,
+    "year_built": 1982,
+    "price_per_sqft": 122,
+    "dom": 0,
+    "status": "Active",
+    "mls": "17140415",
+    "source": "HAR",
+    "scenario_id": 7,
+    "har_url": "https://www.har.com/homedetail/17611-arcadia-dr-katy-tx-77449/17140415",
+    "zillow_url": null,
+    "agent": {
+      "name": "Lisa Marie Montes",
+      "brokerage": "Call It Closed Realty",
+      "phone": null
+    },
+    "sms_message": "Hi Lisa, this is Vivek, local Investor. Interested in your listing at 17611 Arcadia Dr, Katy, TX 77449, Katy TX 77449. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291805,
+    "address": "5738 Cerritos Dr",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77035",
+    "price": 395000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1747,
+    "year_built": 1960,
+    "price_per_sqft": 226,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "9646312",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/5738-cerritos-dr-houston-tx-77035/9646312",
+    "zillow_url": null,
+    "agent": {
+      "name": "Laura Cooper",
+      "brokerage": "eXp Realty LLC",
+      "phone": "7133050735"
+    },
+    "sms_message": "Hi Laura, this is Vivek, local Investor. Interested in your listing at 5738 Cerritos Dr, Houston TX 77035. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291806,
+    "address": "5226 Fountainbridge Ln",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77069",
+    "price": 415000,
+    "beds": 5,
+    "baths": 3.5,
+    "sqft": 3012,
+    "year_built": 1979,
+    "price_per_sqft": 138,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "3437324",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/5226-fountainbridge-ln-houston-tx-77069/3437324",
+    "zillow_url": null,
+    "agent": {
+      "name": "Joseph Cummings",
+      "brokerage": "Compass RE Texas, LLC - Houston",
+      "phone": "5126899301"
+    },
+    "sms_message": "Hi Joseph, this is Vivek, local Investor. Interested in your listing at 5226 Fountainbridge Ln, Houston TX 77069. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
+  },
+  {
+    "id": 16291807,
+    "address": "1501 Ennis St",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77003",
+    "price": 649900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2085,
+    "year_built": 1930,
+    "price_per_sqft": 312,
+    "dom": 0,
+    "status": "Coming Soon",
+    "mls": "2943730",
+    "source": "HAR",
+    "scenario_id": 10,
+    "har_url": "https://www.har.com/homedetail/1501-ennis-st-houston-tx-77003/2943730",
+    "zillow_url": null,
+    "agent": {
+      "name": "Erica Wetherell",
+      "brokerage": "Compass RE Texas, LLC - Memorial",
+      "phone": "7132994632"
+    },
+    "sms_message": "Hi Erica, this is Vivek, local Investor. Interested in your listing at 1501 Ennis St, Houston TX 77003. Are you available to walk the property? Is there a lockbox on site? Thank you!",
+    "ai_report": {
+      "arv_low": null,
+      "arv_high": null,
+      "comps": [],
+      "red_flags": [],
+      "opportunity_notes": []
+    }
   }
 ]
